@@ -1,0 +1,26 @@
+:root {
+  --felt-primary: #EFE6D2;
+  --felt-secondary: #A3997F;
+  --felt-tertiary: #C22C2C;
+  --felt-neutral: #0C2418;
+  --felt-surface: #143226;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--felt-neutral);
+  color: var(--felt-primary);
+  font-family: 'Lora', serif;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Playfair Display', serif;
+}
